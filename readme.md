@@ -17,7 +17,7 @@ Urban Heat Islands (UHIs) are localized areas of elevated temperatures in urban 
 
 ## **Objectives**  
 1. Analyze satellite data to identify current heat islands.  
-2. Use ML models to predict how UHIs will evolve under different scenarios.  
+2. Use recommendation sstems using Lang Graph and Generative AI models to predict how UHIs will evolve under different scenarios.  
 3. Develop a user-friendly visualization dashboard to display findings and mitigation strategies.  
 
 ---
