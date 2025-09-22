@@ -3,7 +3,7 @@ Here’s a **comprehensive overview** of the Urban Heat Island (UHI) project fro
 ---
 
 ## **Project Title**  
-**GeoSmartPredict: Urban Heat Island Detection and Forecasting Platform**
+**GeoSmartPredict: Urban Heat Detection and Forecasting Prediction Platform**
 
 ---
 
